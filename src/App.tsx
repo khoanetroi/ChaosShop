@@ -1,13 +1,5 @@
-import { useState } from 'react'
-
 function App() {
-  const [count, setCount] = useState(0)
-
-  return (
-    <>
-  
-    </>
-  )
+  return null; // App is now just a placeholder, routing is handled by RouterProvider
 }
 
 export default App
